@@ -55,5 +55,12 @@
 
 </p>
 </details>
+<details><summary>December</summary>
+
+##### 1-12-2026
+* [Harvard Just Measured the AI Productivity Paradox](https://www.youtube.com/watch?v=Oe9ipmsKNQA) #IA #paradox #science #data 
+
+</p>
+</details>
 
 
