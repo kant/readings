@@ -58,8 +58,10 @@
 <details><summary>December</summary>
 
 ##### 1-12-2026
-* [Harvard Just Measured the AI Productivity Paradox](https://www.youtube.com/watch?v=Oe9ipmsKNQA) #IA #paradox #science #data 
+* [Harvard Just Measured the AI Productivity Paradox](https://www.youtube.com/watch?v=Oe9ipmsKNQA) #IA #paradox #science #data
 
+##### 6-12-2026
+* [The Art Institute of Chicago: artist talk Tadao Ando](https://www.youtube.com/watch?v=cV0hiUcFFG8) #architecture #japan #insight #minimalism
 </p>
 </details>
 
