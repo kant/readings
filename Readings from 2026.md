@@ -62,6 +62,10 @@
 
 ##### 6-12-2026
 * [The Art Institute of Chicago: artist talk Tadao Ando](https://www.youtube.com/watch?v=cV0hiUcFFG8) #architecture #japan #insight #minimalism
+
+
+#### 18-12-2026
+* [Claude Conjectures](https://www.anthropic.com/conjectures) #science #IA
 </p>
 </details>
 
